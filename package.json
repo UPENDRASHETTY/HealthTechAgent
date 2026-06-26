@@ -1,0 +1,41 @@
+{
+  "name": "medsync-ai-backend",
+  "version": "1.0.0",
+  "description": "MedSync AI - Medical Continuity Platform Backend with Agent Orchestration",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon src/server.js",
+    "start": "node src/server.js",
+    "build": "echo 'No build step required for Node.js'",
+    "lint": "eslint src/**/*.js",
+    "test": "jest --coverage"
+  },
+  "dependencies": {
+    "@google-cloud/aiplatform": "^3.20.0",
+    "@google-cloud/documentai": "^8.7.0",
+    "@google-cloud/firestore": "^7.3.0",
+    "@google-cloud/logging": "^11.0.0",
+    "@google-cloud/storage": "^7.7.0",
+    "@google-cloud/vertexai": "^1.1.0",
+    "express": "^4.18.2",
+    "firebase-admin": "^12.0.0",
+    "dotenv": "^16.3.1",
+    "cors": "^2.8.5",
+    "multer": "^1.4.5-lts.1",
+    "uuid": "^9.0.1",
+    "helmet": "^7.1.0",
+    "express-rate-limit": "^7.1.5",
+    "winston": "^3.11.0",
+    "zod": "^3.22.4",
+    "pdf-parse": "^1.1.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2",
+    "eslint": "^8.56.0",
+    "jest": "^29.7.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "enabled": true,
+  "name": "Setup MedSync AI Project",
+  "description": "Set up project structure for MedSync AI backend",
+  "version": "1",
+  "when": {
+    "type": "userTriggered"
+  },
+  "then": {
+    "type": "runCommand",
+    "command": ""
+  }
+}
